@@ -77,7 +77,7 @@ I’m a developer from India focused on building impactful solutions across web 
 - 👨‍💻 [ResearchOS](https://github.com/HarshavardhanKakarla/ResearchOS)-A production level RAG assistant for researchers
 - 🌾 [AgriDetect](https://github.com/HarshavardhanKakarla/AgriDetect) — Plant disease recognition using deep learning
 - 🧠 [Drowsiness-Detection](https://github.com/HarshavardhanKakarla/Drowsiness-Detection) — Real-time offline driver alert system
-- 🏋️ [Fitness-Monitoring](https://github.com/HarshavardhanKakarla/Fitness-Monitoring) — AI-powered fitness analyzer with pose estimation
+- 🏋️ [Fitness-Monitor](https://github.com/HarshavardhanKakarla/Fitness-Monitor) — AI-powered fitness analyzer with pose estimation
 - 🧾 [finance-backend](https://github.com/HarshavardhanKakarla/finance-backend) — Secure backend for finance dashboard analytics
 - 🛒 [Food-Delivery](https://github.com/HarshavardhanKakarla/Food-Delivery) — Modern online food ordering experience
 - 🧰 [Manufacturing-Maintenance-Assistant](https://github.com/HarshavardhanKakarla/Manufacturing-Maintenance-Assistant) — Maintenance knowledge assistant with traceable answers
